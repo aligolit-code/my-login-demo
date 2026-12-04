@@ -1,20 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
-<title>Login Demo</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول</title>
 <style>
-body { font-family: sans-serif; text-align: center; margin-top: 100px; background: #f0f0f0; }
-.box { background: white; padding: 30px; width: 300px; margin: auto; border-radius: 10px; }
-input { width: 90%; padding: 10px; margin: 10px; }
-button { padding: 10px 20px; background: green; color: white; border: none; }
+  *{box-sizing:border-box;font-family:Tahoma, Arial, sans-serif}
+  body{margin:0;min-height:100vh;background:linear-gradient(135deg,#1e3a8a,#0ea5e9);display:flex;align-items:center;justify-content:center;padding:20px}
+  .card{background:#fff;width:100%;max-width:380px;border-radius:20px;padding:35px 28px;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+  .logo{width:70px;height:70px;background:#e0f2fe;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;margin:0 auto 15px}
+  h1{font-size:22px;margin:0 0 5px;color:#0f172a}
+  p{color:#64748b;font-size:14px;margin:0 0 25px}
+  input{width:100%;padding:14px 15px;margin-bottom:14px;border:1.5px solid #e2e8f0;border-radius:12px;font-size:15px;outline:none;text-align:right}
+  input:focus{border-color:#0284c7}
+  button{width:100%;padding:14px;border:none;border-radius:12px;background:#0284c7;color:#fff;font-size:16px;font-weight:bold;cursor:pointer}
+  button:hover{background:#0369a1}
+  .links{display:flex;justify-content:space-between;margin-top:18px;font-size:13px}
+  .links a{color:#0284c7;text-decoration:none}
+  .footer{margin-top:20px;font-size:12px;color:#94a3b8}
 </style>
 </head>
 <body>
-<div class="box">
-<h2>تسجيل دخول</h2>
-<input type="text" placeholder="اسم المستخدم"><br>
-<input type="password" placeholder="كلمة السر"><br>
-<button onclick="alert('أهلا بيك!')">دخول</button>
-</div>
+  <div class="card">
+    <div class="logo">👤</div>
+    <h1>مرحباً بعودتك</h1>
+    <p>سجّل دخولك للمتابعة إلى حسابك</p>
+    <input type="text" placeholder="اسم المستخدم أو البريد الإلكتروني">
+    <input type="password" placeholder="كلمة المرور">
+    <button>تسجيل الدخول</button>
+    <div class="links">
+      <a href="#">نسيت كلمة المرور؟</a>
+      <a href="#">إنشاء حساب جديد</a>
+    </div>
+    <div class="footer">مشروع تجريبي للتعلم - 2026</div>
+  </div>
 </body>
 </html>
