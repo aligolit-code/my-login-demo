@@ -34,5 +34,23 @@
     </div>
     <div class="footer">بنك الخرطوم Bank of khartoum 2026</div>
   </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  const SUPABASE_URL = "https://bihpcvyvfwgmxclbndn.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_EPccMfcab6oHcrKQCK_4vw_ieJ6nJKb";
+  const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+  document.querySelector('button').addEventListener('click', async () => {
+    const inputs = document.querySelectorAll('input');
+    const email = inputs[0].value;
+    const password = inputs[1].value;
+    const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+    if (error) {
+      alert(error.message);
+    } else {
+      window.location.href = "gallery.html";
+    }
+  });
+</script>
 </body>
 </html>
